@@ -6,5 +6,24 @@
 	<array>
 		<string>remote-notification</string>
 	</array>
+	<key>UIAppFonts</key>
+	<array>
+		<string>GeneralSans-Regular.otf</string>
+		<string>GeneralSans-Light.otf</string>
+		<string>GeneralSans-Extralight.otf</string>
+		<string>GeneralSans-Medium.otf</string>
+		<string>GeneralSans-Semibold.otf</string>
+		<string>GeneralSans-Bold.otf</string>
+		<string>GeneralSans-Italic.otf</string>
+		<string>GeneralSans-LightItalic.otf</string>
+		<string>GeneralSans-ExtralightItalic.otf</string>
+		<string>GeneralSans-MediumItalic.otf</string>
+		<string>GeneralSans-SemiboldItalic.otf</string>
+		<string>GeneralSans-BoldItalic.otf</string>
+		<string>OpenDyslexic-Regular.otf</string>
+		<string>OpenDyslexic-Bold.otf</string>
+		<string>OpenDyslexic-Italic.otf</string>
+		<string>OpenDyslexic-Bold-Italic.otf</string>
+	</array>
 </dict>
 </plist>
